@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+  <link rel="stylesheet" href="./from.css" />
+  <!-- connector of css -->
+
+  <title>form</title>
+</head>
+
+<body>
+  <div class="container">
+    <div class="video_cont">
+      <video autoplay muted loop playsinline preload="none" src="/pic/v2.mp4"></video>
+    </div>
+    <div class="form">
+      <input class="name_inp" type="text" placeholder=" Register Your name" />
+      <input class="email_inp" type="email" placeholder="Register Your email" />
+      <input class="phone_inp" type="tel" placeholder=" Your phone Number"
+        oninput="this.value = this.value.replace(/[^0-9]/g, '')" />
+
+      <div class="prod_inp">
+      </div>
+
+      <h3 class="product_name"></h3>
+      <div class="estimated_time"></div>
+
+      <select class="fil_inp"> </select>
+
+      <select class="colors">
+        <option value="red">Red</option>
+        <option value="blue">Blue</option>
+        <option value="green">Green</option>
+        <option value="yellow">Yellow</option>
+        <option value="orange">Orange</option>
+        <option value="purple">Purple</option>
+        <option value="pink">Pink</option>
+        <option value="brown">Brown</option>
+        <option value="black">Black</option>
+        <option value="white">White</option>
+
+      </select>
+
+      <input placeholder="Nozzel size" type="number" min="0.5" step="0.1" class="nozzel">
+      <button class="submit">Submit</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./form.js"></script>
+</body>
+
+</html>
